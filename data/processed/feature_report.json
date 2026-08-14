@@ -1,0 +1,36 @@
+{
+  "rows": 27820,
+  "columns": [
+    "Date",
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "ticker",
+    "sector",
+    "return",
+    "ma_5",
+    "ma_10",
+    "vol_change",
+    "target"
+  ],
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BAC",
+    "CVX",
+    "JNJ",
+    "JPM",
+    "MSFT",
+    "PFE",
+    "WMT",
+    "XOM"
+  ],
+  "date_min": "2015-01-15",
+  "date_max": "2026-02-06",
+  "target_distribution": {
+    "1": 14418,
+    "0": 13402
+  }
+}

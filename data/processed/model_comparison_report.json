@@ -1,0 +1,87 @@
+{
+  "primary_metric": "f1_score",
+  "models": [
+    {
+      "model_version_id": "bd12476f-a33b-4992-b0b4-57bfadd352ab",
+      "algorithm": "LogisticRegression",
+      "accuracy": 0.5382818116462976,
+      "precision": 0.5382818116462976,
+      "recall": 1.0,
+      "f1_score": 0.6998481130973244,
+      "confusion_matrix": [
+        [
+          0,
+          2569
+        ],
+        [
+          0,
+          2995
+        ]
+      ],
+      "artifact_path": "models\\bd12476f-a33b-4992-b0b4-57bfadd352ab.pkl"
+    },
+    {
+      "model_version_id": "21f6877d-3c18-468f-9bfd-560e6b17c955",
+      "algorithm": "RandomForest",
+      "accuracy": 0.4953271028037383,
+      "precision": 0.5316627158821537,
+      "recall": 0.5242070116861436,
+      "f1_score": 0.5279085406859448,
+      "confusion_matrix": [
+        [
+          1186,
+          1383
+        ],
+        [
+          1425,
+          1570
+        ]
+      ],
+      "artifact_path": "models\\21f6877d-3c18-468f-9bfd-560e6b17c955.pkl"
+    },
+    {
+      "model_version_id": "e407a103-afc8-4102-8a8b-4564c1f8ccc1",
+      "algorithm": "GradientBoosting",
+      "accuracy": 0.5158159597411934,
+      "precision": 0.5366269165247018,
+      "recall": 0.7362270450751253,
+      "f1_score": 0.620777027027027,
+      "confusion_matrix": [
+        [
+          665,
+          1904
+        ],
+        [
+          790,
+          2205
+        ]
+      ],
+      "artifact_path": "models\\e407a103-afc8-4102-8a8b-4564c1f8ccc1.pkl"
+    }
+  ],
+  "best_model": {
+    "model_version_id": "bd12476f-a33b-4992-b0b4-57bfadd352ab",
+    "algorithm": "LogisticRegression",
+    "accuracy": 0.5382818116462976,
+    "precision": 0.5382818116462976,
+    "recall": 1.0,
+    "f1_score": 0.6998481130973244,
+    "confusion_matrix": [
+      [
+        0,
+        2569
+      ],
+      [
+        0,
+        2995
+      ]
+    ],
+    "artifact_path": "models\\bd12476f-a33b-4992-b0b4-57bfadd352ab.pkl"
+  },
+  "promotion_result": {
+    "model_version_id": "bd12476f-a33b-4992-b0b4-57bfadd352ab",
+    "approved": false,
+    "activated": false,
+    "reason": "best_model_failed_thresholds"
+  }
+}

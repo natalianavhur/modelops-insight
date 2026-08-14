@@ -1,0 +1,45 @@
+{
+  "rows": 27910,
+  "columns": [
+    "Date",
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "ticker",
+    "sector"
+  ],
+  "missing_values": {
+    "Date": 0,
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 0,
+    "Volume": 0,
+    "ticker": 0,
+    "sector": 0
+  },
+  "bad_date_rows": 0,
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BAC",
+    "CVX",
+    "JNJ",
+    "JPM",
+    "MSFT",
+    "PFE",
+    "WMT",
+    "XOM"
+  ],
+  "sectors": [
+    "Consumer",
+    "Energy",
+    "Finance",
+    "Healthcare",
+    "Technology"
+  ],
+  "date_min": "2015-01-02",
+  "date_max": "2026-02-06"
+}

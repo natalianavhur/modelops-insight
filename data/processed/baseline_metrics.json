@@ -1,0 +1,23 @@
+{
+  "algorithm": "LogisticRegression",
+  "features": [
+    "return",
+    "ma_5",
+    "ma_10",
+    "Volume"
+  ],
+  "accuracy": 0.51725377426312,
+  "confusion_matrix": [
+    [
+      0,
+      2686
+    ],
+    [
+      0,
+      2878
+    ]
+  ],
+  "rows_total": 27820,
+  "rows_train": 22256,
+  "rows_test": 5564
+}
